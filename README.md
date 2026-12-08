@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Akshat 👋
 
-<!--
-**akshat0222/akshat0222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI/ML developer who builds end-to-end products: retrieval-augmented generation (RAG) systems, NLP tools, computer-vision pipelines and polished full-stack web apps.
 
-Here are some ideas to get you started:
+### 🚀 Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Stack |
+|---|---|---|
+| [**SkillBridge AI**](https://github.com/akshat0222/SkillBridge-AI-Job-Recommendation-Skill-Gap-Analysis) | Upload a resume and get live job matches, a ranked skill-gap report, an ATS score and a day-by-day PDF learning plan, all on open-source models | Python, spaCy, Hugging Face, Streamlit |
+| [**Enterprise Intelligence Platform**](https://github.com/akshat0222/Enterprise-Intelligence-Platform) | Multi-user RAG platform with hybrid retrieval, cited answers, a LangGraph agent, conversation memory and an evaluation harness | Python, LangGraph, Postgres + pgvector, TypeScript, Docker |
+| [**Floor Similarity Ranking**](https://github.com/akshat0222/image_segmentation) | Segments floors in room photos and ranks matching flooring products by texture and colour | PyTorch, SegFormer, ResNet-18 |
+| [**VAYRO**](https://github.com/akshat0222/vayro-perfume-store) | Luxury perfume storefront with an interactive aura hero and animated product showcase | React, TypeScript, Tailwind CSS, Framer Motion |
+
+### 🛠️ Tech stack
+
+**Languages:** Python · TypeScript · JavaScript · SQL  
+**AI / ML:** LangGraph · RAG · Hugging Face · spaCy · PyTorch · computer vision  
+**Web:** React · Tailwind CSS · Framer Motion · Streamlit  
+**Data & infra:** PostgreSQL · pgvector · Docker · Git
+
+### 📫 Get in touch
+
+Open to AI/ML and full-stack roles. Feel free to reach out through GitHub.
